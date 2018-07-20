@@ -1,1 +1,1 @@
-CDN - Content Delivery Network content where it is cached
+Edge Location - Content Delivery Network content where it is cached
