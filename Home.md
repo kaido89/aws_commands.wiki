@@ -12,3 +12,10 @@ Get EC2 meta data
 ```
 curl http://169.254.169.254/latest/meta-data
 ```
+
+Boto3 handle code
+```
+session = boto3.Session(profile_name='',region_name='')
+ec2 = session.client("ec2")
+ec2["RouteTables"][0]['Routes']
+```
