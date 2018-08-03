@@ -19,3 +19,8 @@ session = boto3.Session(profile_name='',region_name='')
 ec2 = session.client("ec2")
 ec2["RouteTables"][0]['Routes']
 ```
+
+CloudTrail watch
+```
+aws cloudtrail lookup-events --lookup-attributes AttributeKey=Username,AttributeValue=USERNAMEVALUE --profile kaido89
+```
