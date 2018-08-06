@@ -24,3 +24,10 @@ CloudTrail watch
 ```
 aws cloudtrail lookup-events --lookup-attributes AttributeKey=Username,AttributeValue=USERNAMEVALUE --profile kaido89
 ```
+
+SSM store parameter
+```
+aws ssm put-parameter --name *name* --value *name_value*  --type SecureString
+aws ssm describe-parameters
+aws ssm get-parameter --name *name*  --with-decryption
+```
